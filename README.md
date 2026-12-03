@@ -79,6 +79,7 @@ class Newsoyes:
 | 👓 **[SeeSpeak](https://github.com/newsoyes/SeeSpeak)** | อุปกรณ์เสริมแว่นตาอัจฉริยะสำหรับผู้บกพร่องทางสายตา น้ำหนักเบาเพียง 16.5 กรัม ทำงาน 5 โหมดด้วยปุ่มเดียว | `ESP32-S3` `OV3660` `Gemini AI` `3D Print` | [📖 ดูรายละเอียด](https://github.com/newsoyes/SeeSpeak) |
 | ✂️ **[Captext](https://github.com/newsoyes/Captext)** | แอปแคปหน้าจอ OCR ออฟไลน์ 100% รองรับ 60+ ภาษา, สแกน QR, แปลภาษาทับภาพสไตล์ Google Lens และแปะสติกเกอร์ลอยบนจอ | `C#` `.NET 10` `PP-OCRv5 ONNX` `DirectML` | [⬇️ โหลด EXE](https://github.com/newsoyes/Captext/releases/latest) |
 | 🐱 **[MeowVision AI](https://github.com/newsoyes/cat-breed-classifier)** | เว็บแอป AI จำแนกสายพันธุ์แมว 66 สายพันธุ์ (Top-5 Acc 87.34%) พร้อมระบบตรวจคุณภาพภาพอัตโนมัติ | `PyTorch` `ConvNeXt-Tiny` `Streamlit` | [🚀 เปิดเว็บเลย](https://cat-breed-classifier-pykoqmu7mjjmnjmzkpk9wr.streamlit.app/) |
+| 🧠 **[StudyMate AI](https://github.com/newsoyes/studymate-ai-userscript)** | สคริปต์ Tampermonkey ผู้ช่วยสรุปบทเรียน อธิบายคำศัพท์ แฟลชการ์ดพลิกได้ และข้อสอบซ้อมมือบนทุกหน้าเว็บ | Userscript Shadow DOM Gemini Groq | [🌐 เดโม / ติดตั้ง](https://newsoyes.github.io/studymate-ai-userscript/) |
 
 ---
 
